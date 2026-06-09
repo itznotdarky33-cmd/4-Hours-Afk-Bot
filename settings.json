@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
-    "password": "",
+    "username": "AfkBhai",
+    "password": "Trio",
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
+    "ip": "BlindSpotPS.enderman.cloud",
     "port": 25565,
-    "version": "1.20.1",
+    "version": "1.21.4",
     "try-creative": false
   },
   "position": {
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to SoloPlayz!",
-        "Want Cheap Premium MC Server? https://discord.gg/VRMUnDkf95"
+        "Im Not A Normal Player I'm a Afk Player",
+        "ImAfk",
+        "Wanna Get all Info First. Join BlindSpøtSmp's Discord Server!"
       ]
     },
     "chat-log": true,
